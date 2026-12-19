@@ -44,7 +44,7 @@ When you assign a task, the submission interface changes based on the assignee's
 - Realtime updates — tasks and notifications update live
 - Notification bell — in-app with unread count
 - Dark / light mode — system preference + manual toggle, persisted
-- Mobile responsive — works on phone and laptop
+- Mobile responsive — works on phone and laptop.
 
 ---
 
