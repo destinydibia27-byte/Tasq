@@ -188,4 +188,4 @@ Add env vars in Vercel project settings. Add `vercel.json` for SPA routing:
 - React Native mobile apps
 - AI workload balancing (auto-suggest assignees)
 - Slack / Discord notification webhooks
-- Export team activity report (PDF)
+- Export team activity report (PDF).
